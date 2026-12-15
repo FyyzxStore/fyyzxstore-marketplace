@@ -1,47 +1,47 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FyyzxStore - Marketplace Akun Game</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d13"><meta name="description" content="FyyzxStore - katalog marketplace akun game.">
+<title>FyyzxStore — Game Marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <header>
-    <h1>FyyzxStore</h1>
-    <p>Marketplace Akun Game Terpercaya</p>
-  </header>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#produk">Produk</a>
-    <a href="#kontak">Kontak</a>
-  </nav>
-
-  <main>
-    <section id="home" class="hero">
-      <h2>Welcome to FyyzxStore!</h2>
-      <p>Temukan akun game impianmu di sini.</p>
-      <a href="#produk" class="btn">Lihat Produk</a>
-    </section>
-
-    <section id="produk">
-      <h2>Produk Kami</h2>
-      <div id="product-list"></div>
-    </section>
-
-    <section id="kontak">
-      <h2>Hubungi Kami</h2>
-      <p>Pesan akun game melalui WhatsApp.</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 FyyzxStore. All Rights Reserved.</p>
-  </footer>
-
-  <script src="app.js"></script>
-</body>
-</html>
+<div class="topline">FYYZXSTORE <span>•</span> DIGITAL GAME MARKETPLACE <span class="top-right">LEVEL UP YOUR GAME</span></div>
+<header class="header">
+  <a class="brand" href="#"><span class="brand-icon">F<span>.</span></span><span>FYYZX<span class="lime">STORE</span><small>GAME ACCOUNT MARKETPLACE</small></span></a>
+  <nav id="nav"><a href="#home">Beranda</a><a class="active" href="#catalog">Katalog</a><a href="#how">Cara Beli</a></nav>
+  <a class="header-cta" href="#catalog">Cari akun <b>↗</b></a>
+  <button class="menu" id="menu" aria-label="Menu">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy"><div class="eyebrow"><i></i> YOUR GAME. YOUR ACCOUNT.</div>
+    <h1>Find your next<br><em>favorite account.</em></h1>
+    <p>Jelajahi pilihan akun game dari FyyzxStore. Temukan produk, cek detail, dan kirim permintaan pesanan dengan mudah.</p>
+    <a class="btn-primary" href="#catalog">JELAJAHI KATALOG <b>↓</b></a>
+    <div class="hero-foot"><span>01 / PILIH GAME</span><span>02 / CEK DETAIL</span><span>03 / PESAN</span></div>
+  </div>
+  <div class="hero-side"><div class="hero-shape"><span>F</span><b>GAME<br>ON.</b><small>FYYZXSTORE / EST. 2026</small></div><div class="side-stamp">DIGITAL<br>COLLECTION <strong>✳</strong></div></div>
+</section>
+<section class="catalog" id="catalog">
+  <div class="catalog-head"><div><div class="eyebrow">BROWSE COLLECTION</div><h2>Explore the <em>catalog.</em></h2><p>Pilihan akun game untuk menemani permainanmu.</p></div><div class="catalog-count"><b id="count">03</b><span>PRODUCTS</span></div></div>
+  <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Mobile Legends">Mobile Legends</button><button class="filter" data-filter="Free Fire">Free Fire</button><button class="filter" data-filter="Roblox">Roblox</button></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Cari akun..."></label></div>
+  <div class="product-grid" id="products"></div>
+  <div class="catalog-note">FYYZXSTORE / PRODUCT LIST <span>Harga dan stok dapat berubah. Konfirmasi kepada admin.</span></div>
+</section>
+<section class="how" id="how"><div><div class="eyebrow">HOW TO ORDER</div><h2>Three steps.<br><em>Easy order.</em></h2><p>Proses pemesanan sederhana dan langsung terhubung ke WhatsApp admin.</p></div><div class="steps"><article><b>01</b><div><h3>Pilih produk</h3><p>Gunakan filter atau pencarian untuk menemukan akun.</p></div></article><article><b>02</b><div><h3>Isi formulir</h3><p>Masukkan nama, nomor WhatsApp, dan catatan pesanan.</p></div></article><article><b>03</b><div><h3>Kirim pesanan</h3><p>Periksa ringkasan lalu lanjutkan percakapan di WhatsApp.</p></div></article></div></section>
+<section class="safety"><b>CATATAN KEAMANAN</b><p>Jangan pernah mengirim password email pribadi, kode OTP, atau informasi rahasia. Pastikan transaksi sesuai ketentuan layanan game terkait.</p></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-icon">F<span>.</span></span><span>FYYZX<span class="lime">STORE</span><small>GAME ACCOUNT MARKETPLACE</small></span></a><span>© <span id="year"></span> FyyzxStore</span><a href="#home">KEMBALI KE ATAS ↑</a></footer>
+<dialog id="order">
+<form id="order-form"><button type="button" class="close" id="close">×</button><div class="eyebrow">ORDER REQUEST</div><h2 id="order-name">Pesan produk</h2><p class="order-price" id="order-price"></p><input type="hidden" id="order-id">
+<label>Nama pembeli<input id="buyer-name" required maxlength="60" placeholder="Nama kamu"></label>
+<label>Nomor WhatsApp<input id="buyer-phone" required inputmode="tel" maxlength="20" placeholder="Contoh: 081234567890"></label>
+<label>Catatan (opsional)<textarea id="buyer-note" rows="3" maxlength="400" placeholder="Tulis pertanyaan atau catatan"></textarea></label>
+<button class="btn-primary submit" type="submit">LANJUT KE WHATSAPP ↗</button><small class="hint">Pesan akan dibuka di WhatsApp untuk kamu periksa sebelum dikirim.</small>
+</form></dialog>
+<script src="app.js"></script>
+</body></html>
